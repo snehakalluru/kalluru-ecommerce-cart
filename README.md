@@ -24,7 +24,5 @@ Designed with engaging visuals, hover effects, and mobile-friendly layouts to de
 - Enhance UI with animations and sliders  
 - Add testimonials and FAQ section  
 
-
-## 📄 License
-This project is for educational purposes as part of the **GUVI Full Stack Development Course**.  
-All rights reserved © Kalluru’s Cart.
+Live demo:
+https://snehakalluru.github.io/kalluru-ecommerce-cart/
