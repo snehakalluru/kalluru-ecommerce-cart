@@ -4,7 +4,7 @@ This project showcases a modern shopping platform with a clean homepage, product
 Designed with engaging visuals, hover effects, and mobile-friendly layouts to deliver a professional shopping experience.
 
 
-## ✨ Features
+## Features
 - 🏠 **Homepage** with welcome message and call-to-action button  
 - 📦 **Services Section** highlighting products, fashion, groceries, and shopping  
 - 👟 **Product Showcase** with sample items (sneakers, jeans, handbags, outfits)  
@@ -13,12 +13,12 @@ Designed with engaging visuals, hover effects, and mobile-friendly layouts to de
 - ⚡ **CSS Hover Effects** for interactive user experience  
 
 
-## 🛠️ Tech Stack
+## Tech Stack
 - **HTML5** – semantic structure  
 - **CSS3** – styling, layout, responsiveness  
 
 
-## 📈 Future Improvements
+## Future Improvements
 - Add JavaScript for cart functionality  
 - Implement product filters and categories  
 - Enhance UI with animations and sliders  
@@ -26,3 +26,5 @@ Designed with engaging visuals, hover effects, and mobile-friendly layouts to de
 
 Live demo:
 https://snehakalluru.github.io/kalluru-ecommerce-cart/
+
+This is my second mini project and i have learned how to use the CSS with this website
